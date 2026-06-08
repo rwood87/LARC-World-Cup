@@ -376,13 +376,15 @@ const CFG_URL  = 'wc2026_sb_url';
 const CFG_KEY  = 'wc2026_sb_key';
 const CFG_PW   = 'wc2026_admin_pw';
 const DEFAULT_PW = 'worldcup2026';
-
+// Hard-coded defaults — paste your values here
+const DEFAULT_URL = 'https://xxxxxxxxxxxx.supabase.co';  // ← your Project URL
+const DEFAULT_KEY = 'eyJhbGci...';                        // ← your anon key
 let sbClient = null;
 
 function getConfig() {
   return {
-    url: localStorage.getItem(CFG_URL) || '',
-    key: localStorage.getItem(CFG_KEY) || '',
+    url: localStorage.getItem(CFG_URL) || DEFAULT_URL,
+    key: localStorage.getItem(CFG_KEY) || DEFAULT_KEY,
     pw:  localStorage.getItem(CFG_PW)  || DEFAULT_PW
   };
 }
